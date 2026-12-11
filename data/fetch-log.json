@@ -1,5 +1,61 @@
 [
   {
+    "id": 602,
+    "run_at": "2026-12-11T08:10:43Z",
+    "lottery_id": "kapruka",
+    "inserted": 0,
+    "status": "ok",
+    "message": "parsed 13, newest #2547"
+  },
+  {
+    "id": 601,
+    "run_at": "2026-12-11T08:10:43Z",
+    "lottery_id": "shanida",
+    "inserted": 0,
+    "status": "ok",
+    "message": "parsed 13, newest #5532"
+  },
+  {
+    "id": 600,
+    "run_at": "2026-12-11T08:10:43Z",
+    "lottery_id": "super-ball",
+    "inserted": 0,
+    "status": "ok",
+    "message": "parsed 13, newest #3371"
+  },
+  {
+    "id": 599,
+    "run_at": "2026-12-11T08:10:43Z",
+    "lottery_id": "ada-kotipathi",
+    "inserted": 0,
+    "status": "ok",
+    "message": "parsed 13, newest #3197"
+  },
+  {
+    "id": 598,
+    "run_at": "2026-12-11T08:10:43Z",
+    "lottery_id": "govisetha",
+    "inserted": 0,
+    "status": "ok",
+    "message": "parsed 213, newest #4639"
+  },
+  {
+    "id": 597,
+    "run_at": "2026-12-11T08:10:43Z",
+    "lottery_id": "mega-power",
+    "inserted": 0,
+    "status": "ok",
+    "message": "parsed 213, newest #2745"
+  },
+  {
+    "id": 596,
+    "run_at": "2026-12-11T08:10:43Z",
+    "lottery_id": "dhana-nidhanaya",
+    "inserted": 0,
+    "status": "ok",
+    "message": "parsed 213, newest #2427"
+  },
+  {
     "id": 595,
     "run_at": "2026-12-11T07:13:04Z",
     "lottery_id": "kapruka",
@@ -740,62 +796,6 @@
     "run_at": "2026-12-03T18:24:47Z",
     "lottery_id": "shanida",
     "inserted": 0,
-    "status": "ok",
-    "message": "parsed 13, newest #5525"
-  },
-  {
-    "id": 502,
-    "run_at": "2026-12-03T18:24:47Z",
-    "lottery_id": "super-ball",
-    "inserted": 0,
-    "status": "ok",
-    "message": "parsed 13, newest #3364"
-  },
-  {
-    "id": 501,
-    "run_at": "2026-12-03T18:24:47Z",
-    "lottery_id": "ada-kotipathi",
-    "inserted": 0,
-    "status": "ok",
-    "message": "parsed 13, newest #3190"
-  },
-  {
-    "id": 500,
-    "run_at": "2026-12-03T18:24:47Z",
-    "lottery_id": "govisetha",
-    "inserted": 0,
-    "status": "ok",
-    "message": "parsed 213, newest #4632"
-  },
-  {
-    "id": 499,
-    "run_at": "2026-12-03T18:24:47Z",
-    "lottery_id": "mega-power",
-    "inserted": 0,
-    "status": "ok",
-    "message": "parsed 213, newest #2738"
-  },
-  {
-    "id": 498,
-    "run_at": "2026-12-03T18:24:47Z",
-    "lottery_id": "dhana-nidhanaya",
-    "inserted": 0,
-    "status": "ok",
-    "message": "parsed 213, newest #2420"
-  },
-  {
-    "id": 497,
-    "run_at": "2026-12-03T16:43:48Z",
-    "lottery_id": "kapruka",
-    "inserted": 2,
-    "status": "ok",
-    "message": "parsed 13, newest #2540"
-  },
-  {
-    "id": 496,
-    "run_at": "2026-12-03T16:43:48Z",
-    "lottery_id": "shanida",
-    "inserted": 2,
     "status": "ok",
     "message": "parsed 13, newest #5525"
   }
